@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinita Sharma - HR Executive & Talent Acquisition Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Configuration for Custom Colors and Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-indigo': '#4f46e5', // Indigo 600 (Main)
+                        'accent-green': '#10b981', // Emerald 500 (Accent - for success/growth)
+                        'dark-bg': '#1e293b', // Slate 800/900
+                        'light-bg': '#f8fafc', // Slate 50
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Inter', 'sans-serif'],
+                        mono: ['Roboto Mono', 'monospace'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.02)',
+                        'premium': '0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensuring a smooth scrolling experience */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Smooth fade for content transition (Experience Panel) */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeIn {
+            animation: fadeIn 0.3s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Navigation Bar (Sticky) -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#hero" class="text-xl font-bold text-slate-900">
+                    VINITA SHARMA
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <button onclick="scrollToSection('summary')" class="text-slate-600 hover:text-primary-indigo px-3 py-2 text-sm font-medium transition-colors">Summary</button>
+                    <button onclick="scrollToSection('skills')" class="text-slate-600 hover:text-primary-indigo px-3 py-2 text-sm font-medium transition-colors">Core HR Skills</button>
+                    <button onclick="scrollToSection('experience')" class="text-slate-600 hover:text-primary-indigo px-3 py-2 text-sm font-medium transition-colors">Experience</button>
+                    <button onclick="scrollToSection('achievements')" class="text-slate-600 hover:text-primary-indigo px-3 py-2 text-sm font-medium transition-colors">Achievements</button>
+                    <button onclick="scrollToSection('education')" class="text-slate-600 hover:text-primary-indigo px-3 py-2 text-sm font-medium transition-colors">Education</button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-primary-indigo focus:outline-none p-2 rounded-md transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <button onclick="scrollToSection('summary')" class="block w-full text-left px-4 py-2 text-base font-medium text-slate-700 hover:bg-slate-50">Summary</button>
+            <button onclick="scrollToSection('skills')" class="block w-full text-left px-4 py-2 text-base font-medium text-slate-700 hover:bg-slate-50">Core HR Skills</button>
+            <button onclick="scrollToSection('experience')" class="block w-full text-left px-4 py-2 text-base font-medium text-slate-700 hover:bg-slate-50">Experience</button>
+            <button onclick="scrollToSection('achievements')" class="block w-full text-left px-4 py-2 text-base font-medium text-slate-700 hover:bg-slate-50">Achievements</button>
+            <button onclick="scrollToSection('education')" class="block w-full text-left px-4 py-2 text-base font-medium text-slate-700 hover:bg-slate-50">Education</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-24">
+
+        <!-- Hero & Summary Section (HR Focused) -->
+        <section id="summary" class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            <div class="lg:col-span-2 space-y-6">
+                <div class="inline-block bg-primary-indigo/10 text-primary-indigo text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">HR EXECUTIVE | 3+ YEARS EXPERIENCE</div>
+                <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">
+                    Fostering a <span class="text-primary-indigo">People-First Culture</span> for Growth and Performance
+                </h1>
+                <p class="text-lg text-slate-600 leading-relaxed max-w-2xl">
+                    I am a passionate and result-driven HR professional specializing in **end-to-end Talent Acquisition** across IT & Non-IT domains. I focus on fostering a positive culture, streamlining hiring processes, and managing the full employee lifecycle.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="mailto:vinitasharmaofficial22@gmail.com" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-primary-indigo hover:bg-primary-indigo/90 transition-colors">
+                        ✉ Email Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/vinitasharma22" target="_blank" class="inline-flex items-center px-6 py-3 border border-slate-300 text-base font-medium rounded-md text-slate-700 bg-white hover:bg-slate-50 transition-colors">
+                        in LinkedIn
+                    </a>
+                </div>
+                <div class="text-sm text-slate-500 pt-2">
+                    📍 Pune, Maharashtra | 📞 +91 9511263418
+                </div>
+            </div>
+            
+            <!-- Key Highlights Card (HR Metrics) -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl border border-slate-100 lg:col-span-1 transform hover:-translate-y-1 transition-transform duration-300">
+                <h3 class="text-lg font-bold text-slate-900 mb-6 border-b border-slate-100 pb-2">Top HR Specializations</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-primary-indigo mr-3 text-xl">🎯</span>
+                        <div>
+                            <span class="block font-semibold text-slate-800">Talent Acquisition</span>
+                            <span class="text-sm text-slate-500">IT/SAP & Non-IT Recruitment (3+ yrs)</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-accent-green mr-3 text-xl">🤝</span>
+                        <div>
+                            <span class="block font-semibold text-slate-800">Employee Lifecycle Management</span>
+                            <span class="text-sm text-slate-500">Onboarding, Offboarding, Documentation</span>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-purple-500 mr-3 text-xl">✨</span>
+                        <div>
+                            <span class="block font-semibold text-slate-800">Engagement & Relations</span>
+                            <span class="text-sm text-slate-500">Fostering Positive Work Culture</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- HR Core Skills Section -->
+        <section id="skills">
+            <h2 class="text-3xl font-bold text-slate-900 text-center mb-10">Core HR Competencies</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Talent Acquisition -->
+                <div class="bg-white p-6 rounded-2xl shadow-soft border-t-4 border-primary-indigo">
+                    <h3 class="text-xl font-bold text-dark-bg mb-4">Talent Acquisition</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">End-to-End Recruitment</span>
+                        <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">IT & SAP Profiling</span>
+                        <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">Sourcing (LinkedIn, Naukri, Foundit)</span>
+                        <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">Salary Negotiation</span>
+                    </div>
+                </div>
+
+                <!-- HR Generalist -->
+                <div class="bg-white p-6 rounded-2xl shadow-soft border-t-4 border-accent-green">
+                    <h3 class="text-xl font-bold text-dark-bg mb-4">HR Generalist Activities</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-accent-green/10 text-accent-green text-xs rounded-full">Onboarding & Offboarding</span>
+                        <span class="px-3 py-1 bg-accent-green/10 text-accent-green text-xs rounded-full">Employee Documentation</span>
+                        <span class="px-3 py-1 bg-accent-green/10 text-accent-green text-xs rounded-full">Attendance Management</span>
+                        <span class="px-3 py-1 bg-accent-green/10 text-accent-green text-xs rounded-full">Training & Development</span>
+                    </div>
+                </div>
+
+                <!-- Strategic/Soft Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-soft border-t-4 border-purple-500">
+                    <h3 class="text-xl font-bold text-dark-bg mb-4">Strategic & Soft Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-500/10 text-purple-600 text-xs rounded-full">Employee Relations</span>
+                        <span class="px-3 py-1 bg-purple-500/10 text-purple-600 text-xs rounded-full">Talent Management</span>
+                        <span class="px-3 py-1 bg-purple-500/10 text-purple-600 text-xs rounded-full">Candidate Experience</span>
+                        <span class="px-3 py-1 bg-purple-500/10 text-purple-600 text-xs rounded-full">Client Relationship Management</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Interactive Section (Tabbed Layout) -->
+        <section id="experience">
+            <h2 class="text-3xl font-bold text-slate-900 mb-10 text-center">Professional History</h2>
+            <p class="text-slate-600 mt-2 max-w-3xl mx-auto text-center mb-10">
+                Over 3+ years of experience across IT staffing, HR Generalist roles, and complete employee lifecycle management.
+            </p>
+
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Tabs/Timeline List -->
+                <div class="md:w-1/3 flex flex-col space-y-2" id="exp-tabs">
+                    <!-- Tabs will be dynamically injected by JS -->
+                </div>
+
+                <!-- Detail Panel -->
+                <div class="md:w-2/3 bg-white rounded-2xl p-8 shadow-md border border-slate-100 min-h-[300px] flex flex-col justify-center relative transition-all duration-300" id="exp-detail-panel">
+                    <div id="exp-content" class="opacity-100 transition-opacity duration-300">
+                        <!-- Content injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Contributions Section -->
+        <section id="achievements">
+            <h2 class="text-3xl font-bold text-slate-900 mb-10 text-center">Key Contributions & Achievements</h2>
+            <p class="text-slate-600 mt-2 max-w-3xl mx-auto text-center mb-10">
+                Highlights from managing the full recruitment cycle and implementing organizational improvements.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8" id="achievements-grid">
+                
+                <!-- Achievement 1: Eclate Staffing Solution Contributions -->
+                <div class="group bg-white rounded-xl shadow-soft border border-slate-200 overflow-hidden hover:shadow-lg transition-all duration-300 flex flex-col h-full">
+                    <div class="p-6 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold text-slate-900 group-hover:text-primary-indigo transition-colors">Recruitment Optimization</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-primary-indigo/10 text-primary-indigo uppercase">Staffing</span>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium mb-3">Eclate Staffing Solution</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Streamlined the process for IT & SAP profiles from job post creation to final offer negotiation and closing.</p>
+                        
+                        <div class="space-y-1 mt-4">
+                            <div class="flex items-center text-xs text-slate-700">
+                                <span class="text-primary-indigo mr-2">✓</span> Managed end-to-end recruitment for client companies.
+                            </div>
+                            <div class="flex items-center text-xs text-slate-700">
+                                <span class="text-primary-indigo mr-2">✓</span> Maintained proper candidate pipeline for current and future needs.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-4 border-t border-slate-100 text-xs text-slate-500 flex justify-between items-center">
+                        <span class="font-mono">IT & Non-IT Recruitment</span>
+                    </div>
+                </div>
+
+                <!-- Achievement 2: ADA Tech Solutions Contributions -->
+                <div class="group bg-white rounded-xl shadow-soft border border-slate-200 overflow-hidden hover:shadow-lg transition-all duration-300 flex flex-col h-full">
+                    <div class="p-6 flex-grow">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-bold text-slate-900 group-hover:text-accent-green transition-colors">Onboarding & Client Relations</h3>
+                            <span class="text-xs font-bold px-2 py-1 rounded bg-accent-green/10 text-accent-green uppercase">HR Generalist</span>
+                        </div>
+                        <p class="text-sm text-slate-500 font-medium mb-3">ADA Tech Solutions Pvt Ltd</p>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Successfully handled full lifecycle hiring and documentation for IT and Non-IT client requirements.</p>
+                        
+                        <div class="space-y-1 mt-4">
+                            <div class="flex items-center text-xs text-slate-700">
+                                <span class="text-accent-green mr-2">✓</span> Handled smooth onboarding and new joiner introduction rounds.
+                            </div>
+                            <div class="flex items-center text-xs text-slate-700">
+                                <span class="text-accent-green mr-2">✓</span> Maintained strong internal and external client relationships to achieve staffing goals.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-50 p-4 border-t border-slate-100 text-xs text-slate-500 flex justify-between items-center">
+                        <span class="font-mono">Onboarding, Documentation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- Education Column -->
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center">
+                    <span class="bg-primary-indigo/10 text-primary-indigo p-2 rounded-lg mr-3 text-sm">🎓</span> 
+                    Education
+                </h2>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:border-primary-indigo/50 transition-colors">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-900">Bachelor of Arts (BA)</h3>
+                            <span class="text-xs font-mono bg-slate-100 text-slate-600 px-2 py-1 rounded">2025</span>
+                        </div>
+                        <p class="text-primary-indigo text-sm font-medium mt-1">Industrial and Organizational Psychology</p>
+                        <p class="text-slate-500 text-sm mt-1">Modern Education Society's Nowrosjee Wadia College</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm hover:border-primary-indigo/50 transition-colors">
+                        <div class="flex justify-between items-start">
+                            <h3 class="font-bold text-slate-900">Diploma in Computer Engg.</h3>
+                            <span class="text-xs font-mono bg-slate-100 text-slate-600 px-2 py-1 rounded">2020</span>
+                        </div>
+                        <p class="text-primary-indigo text-sm font-medium mt-1">Information Technology</p>
+                        <p class="text-slate-500 text-sm mt-1">Karmaveer Bhaurao Patil Polytechnic, Satara</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages Column (Replacing Certifications) -->
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center">
+                    <span class="bg-accent-green/10 text-accent-green p-2 rounded-lg mr-3 text-sm">🗣️</span> 
+                    Languages & Sourcing Tools
+                </h2>
+                <div class="space-y-4">
+                    <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 mb-2">Primary Languages</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs rounded-full">English (Full Professional)</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs rounded-full">Hindi (Full Professional)</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-700 text-xs rounded-full">Marathi (Full Professional)</span>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-white rounded-xl border border-slate-200 shadow-sm">
+                        <h4 class="font-bold text-slate-900 mb-2">Sourcing & HR Tools</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">LinkedIn Sales Navigator</span>
+                            <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">Apollo</span>
+                            <span class="px-3 py-1 bg-primary-indigo/10 text-primary-indigo text-xs rounded-full">Naukri, Foundit, WorkIndia, Apna</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center text-slate-500 text-sm py-12 border-t border-slate-200">
+            <p>&copy; 2025 Vinita Sharma. HR Portfolio.</p>
+        </footer>
+
+    </main>
+
+    <script>
+        // --- Data Store (Vinita Sharma's Experience) ---
+        const experienceData = [
+            {
+                id: 1,
+                role: "Human Resources Executive",
+                company: "Vionsys IT Solutions India Pvt. Ltd",
+                period: "Dec 2024 – Present",
+                summary: "Currently focused on core HR generalist activities and employee lifecycle management across IT & Non-IT domains.",
+                highlights: [
+                    "Driving employee engagement and fostering a people-first work culture.",
+                    "Involved in end-to-end talent acquisition processes.",
+                    "Managing employee documentation and support."
+                ],
+                tech: ["Talent Management", "Employee Engagement", "Core HR Generalist"]
+            },
+            {
+                id: 2,
+                role: "Human Resources Executive",
+                company: "Eclate Staffing Solution",
+                period: "Mar 2023 – Sep 2024 (1 yr 7 mos)",
+                summary: "Specialized in full-cycle recruitment for client companies, particularly focusing on IT and SAP profiles.",
+                highlights: [
+                    "Created clear and attractive job postings for IT & SAP roles on various portals (Naukri, LinkedIn, etc.).",
+                    "Sourced and shortlisted candidates, conducted initial phone/video interviews, and ensured a smooth interview process.",
+                    "Conducted onboarding and offboarding procedures; involved in training & development activities."
+                ],
+                tech: ["Talent Acquisition", "Onboarding/Offboarding", "Job Posting", "Negotiation"]
+            },
+            {
+                id: 3,
+                role: "Human Resources Recruiting Specialist",
+                company: "ADA Tech Solutions Pvt Ltd",
+                period: "Sep 2022 – Feb 2023 (6 mos)",
+                summary: "Handled comprehensive IT and Non-IT end-to-end recruitment for client and company requirements.",
+                highlights: [
+                    "Executed full recruitment process: job posting, CV screening, telephonic rounds, scheduling, and salary negotiation.",
+                    "Managed the onboarding and documentation process for new joiners, including introduction rounds.",
+                    "Maintained relationships with internal and external clients to meet staffing goals."
+                ],
+                tech: ["End-to-End Recruitment", "Client Relations", "Onboarding"]
+            },
+            {
+                id: 4,
+                role: "Admin & HR Executive",
+                company: "Virtuebyte Private Ltd.",
+                period: "Oct 2021 – Sep 2022 (1 year)",
+                summary: "Controlled the initial hiring procedures, administrative tasks, and employee documentation.",
+                highlights: [
+                    "Managed the hiring procedure: reviewing applicants from portals, setting up interviews, and selection.",
+                    "Handled Attendance Management, Offer letters, and core employee documentation.",
+                    "Created client presentations, quotations, and project requirement documents."
+                ],
+                tech: ["Admin Tasks", "Documentation", "Hiring Procedure", "Client Meetings"]
+            }
+        ];
+
+        // --- Experience Interaction (Tabbed Layout Logic) ---
+        let currentExpId = 1;
+
+        function renderExperience() {
+            const tabContainer = document.getElementById('exp-tabs');
+            const contentContainer = document.getElementById('exp-content');
+            
+            // Render Tabs
+            tabContainer.innerHTML = experienceData.map(exp => `
+                <button onclick="switchExperience(${exp.id})" 
+                    class="text-left px-6 py-3 rounded-md transition-all duration-200 border-l-4 ${currentExpId === exp.id ? 'bg-white shadow-sm border-primary-indigo text-primary-indigo' : 'bg-transparent border-transparent hover:bg-slate-100/70 text-slate-700'}">
+                    <h4 class="font-bold text-slate-900">${exp.role}</h4>
+                    <p class="text-xs text-slate-500 mt-0.5 uppercase tracking-wide">${exp.company}</p>
+                </button>
+            `).join('');
+
+            // Render Content
+            const activeExp = experienceData.find(e => e.id === currentExpId);
+            contentContainer.innerHTML = `
+                <div class="animate-fadeIn">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">${activeExp.role}</h3>
+                            <p class="text-md text-primary-indigo font-medium">${activeExp.company}</p>
+                        </div>
+                        <span class="bg-slate-100 text-slate-600 px-3 py-1 rounded-full text-xs font-mono">${activeExp.period}</span>
+                    </div>
+                    <p class="text-slate-600 mb-5 leading-relaxed">${activeExp.summary}</p>
+                    <ul class="space-y-2 mb-5">
+                        ${activeExp.highlights.map(h => `<li class="flex items-start"><span class="text-primary-indigo mr-2 text-sm">›</span> <span class="text-slate-700 text-sm">${h}</span></li>`).join('')}
+                    </ul>
+                    <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100">
+                        ${activeExp.tech.map(t => `<span class="px-2 py-1 bg-slate-100 text-slate-600 text-xs rounded border border-slate-200">${t}</span>`).join('')}
+                    </div>
+                </div>
+            `;
+        }
+
+        function switchExperience(id) {
+            const panel = document.getElementById('exp-content');
+            panel.style.opacity = '0';
+            setTimeout(() => {
+                currentExpId = id;
+                renderExperience();
+                panel.style.opacity = '1';
+            }, 200);
+        }
+
+        // --- Projects/Achievements Rendering ---
+        // Since there are no "projects" for HR, we repurpose the grid for achievements/contributions.
+        function renderAchievements() {
+            // Nothing to render here, as the content is now static in the HTML for simplicity.
+        }
+
+        // --- Utilities ---
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            const navHeight = 80; 
+            const elementPosition = element.getBoundingClientRect().top;
+            const offsetPosition = elementPosition + window.pageYOffset - navHeight;
+        
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: "smooth"
+            });
+            
+            // Close mobile menu if open
+            const mobileMenu = document.getElementById('mobile-menu');
+            if(!mobileMenu.classList.contains('hidden')){
+                mobileMenu.classList.add('hidden');
+            }
+        }
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderExperience();
+            // renderAchievements(); // No longer needed as content is static
+
+            // Mobile menu toggle
+            document.getElementById('mobile-menu-button').addEventListener('click', () => {
+                const menu = document.getElementById('mobile-menu');
+                menu.classList.toggle('hidden');
+            });
+        });
+
+    </script>
+</body>
+</html>
